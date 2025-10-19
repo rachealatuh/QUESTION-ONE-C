@@ -6,7 +6,7 @@ package spekeapartmentsmanager;
 
 /**
  *
- * @author Shakur
+ * @author
  */
 public class SpekeApartmentsManager {
 
@@ -220,3 +220,4 @@ public class EstateManager {
     }
     
 }
+
