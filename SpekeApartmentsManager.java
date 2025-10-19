@@ -216,8 +216,9 @@ public class EstateManager {
             }
         }
     }
-}e application logic here
+}
     }
     
 }
+
 
